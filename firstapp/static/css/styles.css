@@ -1,0 +1,19 @@
+.sidebar-nav {
+    margin-top: 20px;
+    padding: 0;
+    list-style: none;
+}
+
+body {
+    background-color: #F0F8FF; /* светлый голубой фон страницы */
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+h1 {
+    color: #2E8B57; /* тёмно-зелёный цвет текста */
+    background-color: #E6FAF0; /* мягкий цвет фона заголовка */
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 2px 2px 8px rgba(0,0,0,0.1);
+}
